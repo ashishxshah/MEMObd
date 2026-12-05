@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Lora", Georgia, serif;
+  --font-hand: "Caveat", cursive;
+}
+
+@layer base {
+  html {
+    background-color: #080c1c;
+    color: #f6efe6;
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    letter-spacing: 0.01em;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+/* Custom keyframes using only compositor properties (transform, opacity) */
+@keyframes gentle-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes butterfly-drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-3deg);
+  }
+  50% {
+    transform: translate3d(6px, -10px, 0) rotate(4deg);
+  }
+}
+
+@keyframes wing-flutter {
+  0%, 100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(0.72);
+  }
+}
+
+@keyframes tail-sway {
+  0%, 100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(6deg);
+  }
+}
+
+@keyframes star-pulse {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.18);
+  }
+}
+
+@keyframes fade-up-soft {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up-soft 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-gentle-float {
+  animation: gentle-float 5.5s ease-in-out infinite;
+}
+
+.animate-butterfly-drift {
+  animation: butterfly-drift 6.5s ease-in-out infinite;
+}
+
+.animate-wing-flutter {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wing-flutter 1.6s ease-in-out infinite;
+}
+
+.animate-tail-sway {
+  transform-box: fill-box;
+  transform-origin: bottom left;
+  animation: tail-sway 3.6s ease-in-out infinite;
+}
+
+.animate-star-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: star-pulse 3.2s ease-in-out infinite;
+}
+
+/* Archival stationery paper texture */
+.paper-stationery {
+  background-color: #f6efe6;
+  background-image:
+    radial-gradient(rgba(128, 108, 96, 0.06) 1px, transparent 0),
+    linear-gradient(180deg, rgba(255, 252, 247, 0.75) 0%, rgba(243, 233, 220, 0.9) 100%);
+  background-size: 24px 24px, 100% 100%;
+}
+
+.paper-ruled {
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 35px,
+    rgba(130, 112, 138, 0.13) 35px,
+    rgba(130, 112, 138, 0.13) 36px
+  );
+  background-position-y: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-gentle-float,
+  .animate-butterfly-drift,
+  .animate-wing-flutter,
+  .animate-tail-sway,
+  .animate-star-pulse {
+    animation: none !important;
+  }
+}

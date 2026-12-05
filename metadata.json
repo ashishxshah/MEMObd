@@ -1,0 +1,6 @@
+{
+  "name": "A Little Universe Made for Memo",
+  "description": "A dreamy, celestial interactive birthday universe created exclusively for Memo — December 6th.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
