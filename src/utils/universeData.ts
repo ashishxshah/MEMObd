@@ -327,8 +327,8 @@ export const DEFAULT_UNIVERSE_CONTENT: UniverseContent = {
   letterHeading: 'A Birthday Letter',
   letterSubheading: 'Sealed beneath the December stars — click to open and write your own message.',
   letter: {
-    salutation: 'Dear Memo,',
-    body: '[Write your personal birthday letter here. Click "Edit Letter" above or "Personalize" in the top bar to add your own words, favourite thoughts, and birthday wishes for Memo.]',
+    salutation: 'Memo,',
+    body: 'i love u',
     closing: 'With all my warmth,',
     signature: '[Your Name]',
   },
