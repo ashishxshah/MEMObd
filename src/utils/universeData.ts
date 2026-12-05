@@ -111,21 +111,21 @@ export const DEFAULT_UNIVERSE_CONTENT: UniverseContent = {
     {
       id: 'flower-snake',
       species: 'flower-snake',
-      name: 'Moonflower Serpent',
+      name: 'Gorgeous Serpant',
       category: 'Her Favourite Reptile · Snake',
       note: 'Curled gently around a blooming moonflower — proof that even the misunderstood creatures deserve tenderness and wonder.',
     },
     {
       id: 'butterfly',
       species: 'butterfly',
-      name: 'Lavender Swallowtail',
+      name: 'Little butterfly',
       category: 'Winged Friend · Butterfly',
       note: 'A reminder that patience and quiet growth always turn into something breathtaking.',
     },
     {
       id: 'luna-moth',
       species: 'luna-moth',
-      name: 'Silver Luna Moth',
+      name: 'Silver Moth',
       category: 'Night Visitor · Moth',
       note: 'Drawn to gentle light in the dark, carrying calm and softness wherever the night wanders.',
     },
@@ -277,7 +277,7 @@ export const DEFAULT_UNIVERSE_CONTENT: UniverseContent = {
       x: 84,
       y: 19,
       size: 'lg',
-      message: 'For every dream ahead of you — may each one unfold gently.',
+      message: 'For every dream ahead of you may each one unfold gently.',
     },
     {
       id: 's11',
@@ -300,7 +300,7 @@ export const DEFAULT_UNIVERSE_CONTENT: UniverseContent = {
   ],
   appreciationHeading: 'Things I hope you never forget.',
   appreciationIntro:
-    'If the years ever feel busy or loud, come back to these six quiet truths.',
+    'If the years ever feel busy or loud, come back to these six quiet TRUTHS.',
   reminders: [
     { id: 'r1', text: 'Your kindness is something truly beautiful.' },
     {
@@ -309,7 +309,7 @@ export const DEFAULT_UNIVERSE_CONTENT: UniverseContent = {
     },
     {
       id: 'r3',
-      text: 'Your patience and thoughtfulness matter more than you realise.',
+      text: 'You matter more than you realise.',
     },
     {
       id: 'r4',
@@ -329,7 +329,7 @@ export const DEFAULT_UNIVERSE_CONTENT: UniverseContent = {
     closing: 'WITH LOVE,',
     signature: 'YOUR BSF ASH',
   },
-  finalHeadline: 'Happy Birthday, Memo.',
+  finalHeadline: 'Happiest Birthday, Memo.',
   finalBody:
     'May your life be filled with the same warmth, kindness and happiness that you bring into this world.',
   finalClosing: 'Made with lots of love, exclusively for you.',
