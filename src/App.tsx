@@ -9,13 +9,7 @@ import { ConstellationSection } from './components/ConstellationSection';
 import { AppreciationSection } from './components/AppreciationSection';
 import { BirthdayLetterSection } from './components/BirthdayLetterSection';
 import { FinalSurpriseSection } from './components/FinalSurpriseSection';
-import { PersonalizeDrawer } from './components/PersonalizeDrawer';
 import { DEFAULT_UNIVERSE_CONTENT, type UniverseContent } from './utils/universeData';
-import {
-  loadSavedOverrides,
-  mergeUniverseOverrides,
-  persistOverrides,
-} from './utils/shareState';
 
 function isAutostartEnabled(): boolean {
   if (typeof window === 'undefined') return false;
@@ -26,13 +20,7 @@ export default function App() {
   const [autostart] = useState<boolean>(() => isAutostartEnabled());
   const [isLoading, setIsLoading] = useState<boolean>(() => !isAutostartEnabled());
   const [hasEntered, setHasEntered] = useState<boolean>(() => isAutostartEnabled());
-  const [isPersonalizeOpen, setIsPersonalizeOpen] = useState(false);
-
-  const [content, setContent] = useState<UniverseContent>(() => {
-    const search = typeof window !== 'undefined' ? window.location.search : '';
-    const overrides = loadSavedOverrides(search);
-    return mergeUniverseOverrides(DEFAULT_UNIVERSE_CONTENT, overrides);
-  });
+  const [content, setContent] = useState<UniverseContent>(DEFAULT_UNIVERSE_CONTENT);
 
   useEffect(() => {
     if (!isLoading) return;
@@ -41,11 +29,6 @@ export default function App() {
     }, 750);
     return () => window.clearTimeout(timer);
   }, [isLoading]);
-
-  const handleUpdateContent = (next: UniverseContent) => {
-    setContent(next);
-    persistOverrides(next);
-  };
 
   const handleEnterUniverse = () => {
     setHasEntered(true);
@@ -78,7 +61,7 @@ export default function App() {
         </main>
       ) : (
         <div className={autostart ? 'relative z-10' : 'relative z-10 animate-fade-up'}>
-          <TopNav onOpenPersonalize={() => setIsPersonalizeOpen(true)} />
+          <TopNav />
 
           <main>
             <QualitiesSection
@@ -111,7 +94,7 @@ export default function App() {
               subheading={content.letterSubheading}
               letter={content.letter}
               onUpdateLetter={(nextLetter) =>
-                handleUpdateContent({ ...content, letter: nextLetter })
+                setContent({ ...content, letter: nextLetter })
               }
             />
 
@@ -122,21 +105,6 @@ export default function App() {
               onReplayOpening={handleReplayOpening}
             />
           </main>
-
-          <PersonalizeDrawer
-            isOpen={isPersonalizeOpen}
-            content={content}
-            onChangeContent={handleUpdateContent}
-            onResetAll={() => {
-              handleUpdateContent(DEFAULT_UNIVERSE_CONTENT);
-              if (window.location.search.includes('u=')) {
-                const url = new URL(window.location.href);
-                url.searchParams.delete('u');
-                window.history.replaceState(null, '', url.toString());
-              }
-            }}
-            onClose={() => setIsPersonalizeOpen(false)}
-          />
         </div>
       )}
     </div>
