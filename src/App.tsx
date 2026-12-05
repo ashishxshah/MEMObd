@@ -93,9 +93,6 @@ export default function App() {
               heading={content.letterHeading}
               subheading={content.letterSubheading}
               letter={content.letter}
-              onUpdateLetter={(nextLetter) =>
-                setContent({ ...content, letter: nextLetter })
-              }
             />
 
             <FinalSurpriseSection
