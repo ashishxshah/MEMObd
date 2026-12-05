@@ -100,14 +100,14 @@ export const DEFAULT_UNIVERSE_CONTENT: UniverseContent = {
     {
       id: 'calico-cat',
       species: 'calico-cat',
-      name: 'Stargazer Kitty',
+      name: 'White',
       category: 'Her Favourite · Cat',
       note: 'Curled under the silver sky just like the warmth you bring to everyone lucky enough to know you.',
     },
     {
       id: 'midnight-cat',
       species: 'midnight-cat',
-      name: 'Velvet Whiskers',
+      name: 'Kuro',
       category: 'Her Favourite · Cat',
       note: 'Quietly watching over your dreams with soft paws, gentle purrs, and endless affection.',
     },
@@ -149,7 +149,7 @@ export const DEFAULT_UNIVERSE_CONTENT: UniverseContent = {
     {
       id: 'gecko',
       species: 'gecko',
-      name: 'Pebble Gecko',
+      name: 'Crested Gecko',
       category: 'Gentle Reptile · Gecko',
       note: 'Peeking out from beneath the ferns with bright curious eyes, thankful for a heart as gentle as yours.',
     },
