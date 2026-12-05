@@ -83,12 +83,12 @@ export const DEFAULT_UNIVERSE_CONTENT: UniverseContent = {
   qualitiesIntro:
     'It is never the loudest voice in the room. It is the quiet grace someone carries through every ordinary day.',
   qualities: [
-    { id: 'q1', text: 'MEMO IS THE KINDEST, I SWEAR.' },
-    { id: 'q2', text: 'MEMO MAKES EVERYONE HAPPY JUST BY BEING AROUND.' },
-    { id: 'q3', text: "MEMO IS THE BEST FRIEND ONE CAN HAVE. FR, ASH DOESN'T EVEN WANNA SHARE HER." },
-    { id: 'q4', text: 'MEMO IS CARING — LIKE, THE UTMOST CARING.' },
-    { id: 'q5', text: 'MEMO IS FUNNY AND MEAN SOMETIMES. YESSS, THIS COUNTS TOO.' },
-    { id: 'q6', text: 'LASTLY, MEMO IS MEMO. THE BESTTT.' },
+    { id: 'q1', text: 'MEMO IS THE KINDEST I SWRRRR' },
+    { id: 'q2', text: 'MEMO MAKE EVERYONE HAPPYYYYY JS BY BEING AROUND' },
+    { id: 'q3', text: 'MEMO IS THE BEST FRIEND ONE CAN HAVE FR ASH DONT EVEN WANNA SHARE HER' },
+    { id: 'q4', text: 'MEMO IS CARING LIKE UTMOST CARING,' },
+    { id: 'q5', text: 'MEMO IS FUNNY AND MEAN SOMETIMES YESSS THIS COUNTS TOO' },
+    { id: 'q6', text: 'LASTLY, MEMO IS MEMO. THE BESTT' },
   ],
   gardenHeading: 'Her Little Animal Kingdom',
   gardenIntro:
